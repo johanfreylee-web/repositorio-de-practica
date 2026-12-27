@@ -1,3 +1,3 @@
 #Test repo
-repositorio-de-practica
-this is markdown file
+Repositorio-de-practica
+This is markdown file
